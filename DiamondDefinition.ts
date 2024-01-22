@@ -2,6 +2,7 @@ export type Diamond = {
   x: number;
   y: number;
   radius: number;
+  angle?: number;
 };
 
 export type DiamondDefinition = {
@@ -13,4 +14,5 @@ export type DiamondDefinition = {
   gap?: number;
   backgroundColor?: string;
   lineColor?: string;
+  showGrid?: boolean;
 };

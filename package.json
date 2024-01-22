@@ -1,5 +1,5 @@
 {
-  "name": "Diamonds",
+  "name": "straight_line_art",
   "version": "1.0.0",
   "description": "Making diamond art like I did when I was a kid. :)",
   "main": "index.js",
@@ -7,10 +7,12 @@
   "license": "none",
   "private": true,
   "scripts": {
-    "build": "ts-node scripts/build.ts"
+    "build": "ts-node scripts/build.ts",
+    "watch": "nodemon --watch defs/ --watch scripts -e ts --exec npm run build"
   },
   "devDependencies": {
     "@types/node": "^20.11.5",
+    "nodemon": "^3.0.3",
     "ts-node": "^10.9.2",
     "typescript": "^5.3.3"
   }

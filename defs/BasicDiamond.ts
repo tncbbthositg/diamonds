@@ -5,10 +5,6 @@ const BasicDiamond: DiamondDefinition = {
   height: 20,
 
   shapes: [
-    { x: 0, y: 0, radius: 10 },
-    { x: -10, y: -10, radius: 10 },
-    { x: 10, y: -10, radius: 10 },
-    { x: -10, y: 10, radius: 10 },
     { x: 10, y: 10, radius: 10 },
   ],
 };
