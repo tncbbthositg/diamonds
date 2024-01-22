@@ -1,0 +1,16 @@
+export type Diamond = {
+  x: number;
+  y: number;
+  radius: number;
+};
+
+export type DiamondDefinition = {
+  width: number;
+  height: number;
+
+  shapes: Diamond[];
+
+  gap?: number;
+  backgroundColor?: string;
+  lineColor?: string;
+};
