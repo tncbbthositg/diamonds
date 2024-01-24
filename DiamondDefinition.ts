@@ -11,6 +11,7 @@ export type DiamondDefinition = {
 
   shapes: Diamond[];
 
+  hasFrame?: boolean;
   gap?: number;
   backgroundColor?: string;
   lineColor?: string;

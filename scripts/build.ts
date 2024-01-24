@@ -18,6 +18,7 @@ type GroupConfig = {
   transform?: string;
   stroke?: string;
   style?: string;
+  fill?: string;
 }
 
 const DEFAULTS: OptionalProperties<DiamondDefinition> = {
@@ -25,6 +26,7 @@ const DEFAULTS: OptionalProperties<DiamondDefinition> = {
   backgroundColor: '#fff',
   lineColor: '#000',
   showGrid: false,
+  hasFrame: true,
 };
 
 const DEFS = 'defs';
@@ -39,10 +41,10 @@ function indent(line: string): string {
 }
 
 function group(lines: string[], config: GroupConfig = {}): string[] {
-  const { transform = '', stroke = '', style = '' } = config;
+  const { transform = '', stroke = '', style = '', fill = '' } = config;
 
   return [
-    `<g transform='${transform}' stroke='${stroke}' style='${style}'>`,
+    `<g transform='${transform}' stroke='${stroke}' style='${style}' fill='${fill}'>`,
     ...lines.map(indent),
     '</g>',
   ];
@@ -69,6 +71,10 @@ function line(x1: number, y1: number, x2: number, y2: number): string {
 
 function triangle(x1: number, y1: number, x2: number, y2: number, color: string): string {
   return `<polygon points='0,0 ${x1},${y1} ${x2},${y2}' fill='${color}' stroke='${color}' />`;
+}
+
+function rect(x: number, y: number, width: number, height: number): string {
+  return `<rect x='${x}' y='${y}' width='${width}' height='${height}' />`
 }
 
 function createAngle(x: number, y: number, radius: number, angle: number, definition: Required<DiamondDefinition>): string[] {
@@ -121,6 +127,32 @@ function createGrid(width: number, height: number, gap: number): string[] {
   return group(result, { style: 'opacity: .1; stroke: blue' });
 }
 
+function createFrame(width: number, height: number, frameSize: number, color: string): string[] {
+  const result: string[] = [];
+
+  const frame = group(
+    [
+      rect(-frameSize, -frameSize, width, frameSize),
+      rect(-frameSize, height - 2 * frameSize, width, frameSize),
+      rect(-frameSize, -frameSize, frameSize, height),
+      rect(width - 2 * frameSize, -frameSize, frameSize, height),
+    ],
+    { stroke: 'none', fill: color }
+  );
+
+  const border = group(
+    [
+      rect(0, 0, width - 2 * frameSize, height - 2 * frameSize),
+    ],
+    { fill: 'transparent' }
+  );
+
+  result.push(...frame);
+  result.push(...border);
+
+  return group(result);
+}
+
 async function processDef(fileName: string) {
   console.log('Processing definition file:', fileName);
 
@@ -130,15 +162,20 @@ async function processDef(fileName: string) {
   const def = { ...DEFAULTS, ...defFile.default };
   const dest = path.join('.', BUILD, `${fileRoot}.svg`);
 
-  const { width, height, gap, backgroundColor, lineColor, shapes, showGrid} = def;
+  const { width, height, gap, backgroundColor, lineColor, shapes, showGrid, hasFrame} = def;
 
   const imageWidth = width * gap;
   const imageHeight = height * gap;
 
+  const frameSize = hasFrame ? 2 * gap : 0;
+  const frameWidth = imageWidth + 2 * frameSize;
+  const frameHeight = imageHeight + 2 * frameSize;
+  const viewBox = `-${frameSize} -${frameSize} ${frameWidth} ${frameHeight}`;
+
   const strokeWidth = gap * .08;
 
   const output = [
-    `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${imageWidth}" height="${imageHeight}" stroke="${lineColor}" stroke-width="${strokeWidth}" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.41421;">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${frameWidth}" height="${frameHeight}" viewBox="${viewBox}" stroke="${lineColor}" stroke-width="${strokeWidth}" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.41421;">`,
     `  <rect x='0' y='0' width='${imageWidth}' height='${imageHeight}' fill='${backgroundColor}' stroke='transparent' />`,
   ];
 
@@ -151,6 +188,10 @@ async function processDef(fileName: string) {
 
   if (showGrid) {
     output.push(...createGrid(imageWidth, imageHeight, gap));
+  }
+
+  if (hasFrame) {
+    output.push(...createFrame(frameWidth, frameHeight, frameSize, backgroundColor));
   }
 
   output.push('</svg>');
