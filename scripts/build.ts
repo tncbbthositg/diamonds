@@ -25,6 +25,7 @@ const DEFAULTS: OptionalProperties<DiamondDefinition> = {
   gap: 10,
   backgroundColor: '#fff',
   lineColor: '#000',
+  gridColor: '#0000ff20',
   showGrid: false,
   hasFrame: true,
 };
@@ -99,7 +100,7 @@ function createAngle(x: number, y: number, radius: number, angle: number, defini
 }
 
 function createDiamond(diamond: Diamond, definition: Required<DiamondDefinition>): string[] {
-  const { x, y, radius, angle = 0 } = diamond;
+  const { x, y, radius, angle = 0, stroke, parts } = diamond;
 
   const result: string[] = [];
 
@@ -108,13 +109,19 @@ function createDiamond(diamond: Diamond, definition: Required<DiamondDefinition>
   const bl = createAngle(x, y, radius, angle + 180, definition);
   const tl = createAngle(x, y, radius, angle + -90, definition);
 
-  result.push(...tr, ...br, ...bl, ...tl);
+  if (!parts || parts.includes('tr')) { result.push(...tr); }
+  if (!parts || parts.includes('br')) { result.push(...br); }
+  if (!parts || parts.includes('bl')) { result.push(...bl); }
+  if (!parts || parts.includes('tl')) { result.push(...tl); }
 
-  return group(result);
+  return group(result, { stroke });
 }
 
-function createGrid(width: number, height: number, gap: number): string[] {
+function createGrid(width: number, height: number, definition: Required<DiamondDefinition>): string[] {
+  const { gap, gridColor, showGrid } = definition;
+
   const result: string[] = [];
+  if (!showGrid) { return result; }
 
   for (let x = 0; x <= width; x += gap) {
     result.push(line(x, 0, x, height));
@@ -124,7 +131,7 @@ function createGrid(width: number, height: number, gap: number): string[] {
     result.push(line(0, y, width, y));
   }
 
-  return group(result, { style: 'opacity: .1; stroke: blue' });
+  return group(result, { style: `stroke: ${gridColor}` });
 }
 
 function createFrame(width: number, height: number, frameSize: number, color: string): string[] {
@@ -162,7 +169,7 @@ async function processDef(fileName: string) {
   const def = { ...DEFAULTS, ...defFile.default };
   const dest = path.join('.', BUILD, `${fileRoot}.svg`);
 
-  const { width, height, gap, backgroundColor, lineColor, shapes, showGrid, hasFrame} = def;
+  const { width, height, gap, backgroundColor, lineColor, shapes, hasFrame} = def;
 
   const imageWidth = width * gap;
   const imageHeight = height * gap;
@@ -186,9 +193,7 @@ async function processDef(fileName: string) {
     output.push(...lines);
   });
 
-  if (showGrid) {
-    output.push(...createGrid(imageWidth, imageHeight, gap));
-  }
+  output.push(...createGrid(imageWidth, imageHeight, def));
 
   if (hasFrame) {
     output.push(...createFrame(frameWidth, frameHeight, frameSize, backgroundColor));

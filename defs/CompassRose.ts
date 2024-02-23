@@ -5,6 +5,7 @@ const CompassRose: DiamondDefinition = {
   height: 20,
 
   showGrid: true,
+  gridColor: '#ff000020',
 
   shapes: [
     { x: 10, y: 10, radius: 10, angle: 45 },

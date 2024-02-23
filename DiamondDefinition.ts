@@ -1,8 +1,12 @@
+type DiamondPart = 'tl' | 'tr' | 'bl' | 'br';
+
 export type Diamond = {
   x: number;
   y: number;
   radius: number;
   angle?: number;
+  stroke?: string;
+  parts?: DiamondPart[];
 };
 
 export type DiamondDefinition = {
@@ -15,5 +19,6 @@ export type DiamondDefinition = {
   gap?: number;
   backgroundColor?: string;
   lineColor?: string;
+  gridColor?: string;
   showGrid?: boolean;
 };
