@@ -1,0 +1,1734 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="1800" viewBox="-60 -60 960 1800" stroke="#000" stroke-width="2.4" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:1.41421;">
+  <rect x='0' y='0' width='840' height='1680' fill='#fff' stroke='transparent' />
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(210, 210) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 210) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 210) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 210) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(630, 210) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 210) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 210) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 210) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(630, 630) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 630) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 630) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 630) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(210, 630) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 630) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 630) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 630) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(420, 420) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 420) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 420) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 420) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(420, 1260) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 1260) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 1260) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(420, 1260) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(0, 0) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 0) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 0) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 0) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(840, 0) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 0) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 0) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 0) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(0, 1680) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 1680) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 1680) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 1680) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(840, 1680) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 1680) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 1680) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 1680) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(0, 840) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 840) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 840) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(0, 840) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(840, 840) rotate(0)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 840) rotate(90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 840) rotate(180)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+    <g transform='translate(840, 840) rotate(-90)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-420 30,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-390 60,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-360 90,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-330 120,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-300 150,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-270 180,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-240 210,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-210 240,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-180 270,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-150 300,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-120 330,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-90 360,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-60 390,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-30 420,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-420' x2='30' y2='0' />
+      <line x1='0' y1='-390' x2='60' y2='0' />
+      <line x1='0' y1='-360' x2='90' y2='0' />
+      <line x1='0' y1='-330' x2='120' y2='0' />
+      <line x1='0' y1='-300' x2='150' y2='0' />
+      <line x1='0' y1='-270' x2='180' y2='0' />
+      <line x1='0' y1='-240' x2='210' y2='0' />
+      <line x1='0' y1='-210' x2='240' y2='0' />
+      <line x1='0' y1='-180' x2='270' y2='0' />
+      <line x1='0' y1='-150' x2='300' y2='0' />
+      <line x1='0' y1='-120' x2='330' y2='0' />
+      <line x1='0' y1='-90' x2='360' y2='0' />
+      <line x1='0' y1='-60' x2='390' y2='0' />
+      <line x1='0' y1='-30' x2='420' y2='0' />
+      <line x1='0' y1='0' x2='420' y2='0' />
+      <line x1='0' y1='-420' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(210, 1050) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1050) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1050) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1050) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(630, 1050) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1050) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1050) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1050) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(630, 1470) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1470) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1470) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(630, 1470) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+  <g transform='' stroke='' style='' fill=''>
+    <g transform='translate(210, 1470) rotate(45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1470) rotate(135)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1470) rotate(225)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.98484809834986 42.42640687119284,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715703 84.85281374238568,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.1320343559642 127.27922061357852,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477136 169.70562748477136,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357852 212.1320343559642,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238568 254.55844122715703,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.42640687119284 296.98484809834986,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.98484809834986' x2='42.42640687119284' y2='0' />
+      <line x1='0' y1='-254.55844122715703' x2='84.85281374238568' y2='0' />
+      <line x1='0' y1='-212.1320343559642' x2='127.27922061357852' y2='0' />
+      <line x1='0' y1='-169.70562748477136' x2='169.70562748477136' y2='0' />
+      <line x1='0' y1='-127.27922061357852' x2='212.1320343559642' y2='0' />
+      <line x1='0' y1='-84.85281374238568' x2='254.55844122715703' y2='0' />
+      <line x1='0' y1='-42.42640687119284' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='0' x2='296.98484809834986' y2='0' />
+      <line x1='0' y1='-296.98484809834986' x2='0' y2='0' />
+    </g>
+    <g transform='translate(210, 1470) rotate(-45)' stroke='' style='' fill=''>
+      <polygon points='0,0 0,-296.9848480983499 42.426406871192846,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-254.55844122715706 84.85281374238569,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-212.13203435596424 127.27922061357853,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-169.70562748477138 169.70562748477138,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-127.27922061357853 212.13203435596424,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-84.85281374238569 254.55844122715706,0' fill='#fff' stroke='#fff' />
+      <polygon points='0,0 0,-42.426406871192846 296.9848480983499,0' fill='#fff' stroke='#fff' />
+      <line x1='0' y1='-296.9848480983499' x2='42.426406871192846' y2='0' />
+      <line x1='0' y1='-254.55844122715706' x2='84.85281374238569' y2='0' />
+      <line x1='0' y1='-212.13203435596424' x2='127.27922061357853' y2='0' />
+      <line x1='0' y1='-169.70562748477138' x2='169.70562748477138' y2='0' />
+      <line x1='0' y1='-127.27922061357853' x2='212.13203435596424' y2='0' />
+      <line x1='0' y1='-84.85281374238569' x2='254.55844122715706' y2='0' />
+      <line x1='0' y1='-42.426406871192846' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='0' x2='296.9848480983499' y2='0' />
+      <line x1='0' y1='-296.9848480983499' x2='0' y2='0' />
+    </g>
+  </g>
+<g transform='' stroke='' style='stroke: #0000ff20' fill=''>
+  <line x1='0' y1='0' x2='0' y2='1680' />
+  <line x1='30' y1='0' x2='30' y2='1680' />
+  <line x1='60' y1='0' x2='60' y2='1680' />
+  <line x1='90' y1='0' x2='90' y2='1680' />
+  <line x1='120' y1='0' x2='120' y2='1680' />
+  <line x1='150' y1='0' x2='150' y2='1680' />
+  <line x1='180' y1='0' x2='180' y2='1680' />
+  <line x1='210' y1='0' x2='210' y2='1680' />
+  <line x1='240' y1='0' x2='240' y2='1680' />
+  <line x1='270' y1='0' x2='270' y2='1680' />
+  <line x1='300' y1='0' x2='300' y2='1680' />
+  <line x1='330' y1='0' x2='330' y2='1680' />
+  <line x1='360' y1='0' x2='360' y2='1680' />
+  <line x1='390' y1='0' x2='390' y2='1680' />
+  <line x1='420' y1='0' x2='420' y2='1680' />
+  <line x1='450' y1='0' x2='450' y2='1680' />
+  <line x1='480' y1='0' x2='480' y2='1680' />
+  <line x1='510' y1='0' x2='510' y2='1680' />
+  <line x1='540' y1='0' x2='540' y2='1680' />
+  <line x1='570' y1='0' x2='570' y2='1680' />
+  <line x1='600' y1='0' x2='600' y2='1680' />
+  <line x1='630' y1='0' x2='630' y2='1680' />
+  <line x1='660' y1='0' x2='660' y2='1680' />
+  <line x1='690' y1='0' x2='690' y2='1680' />
+  <line x1='720' y1='0' x2='720' y2='1680' />
+  <line x1='750' y1='0' x2='750' y2='1680' />
+  <line x1='780' y1='0' x2='780' y2='1680' />
+  <line x1='810' y1='0' x2='810' y2='1680' />
+  <line x1='840' y1='0' x2='840' y2='1680' />
+  <line x1='0' y1='0' x2='840' y2='0' />
+  <line x1='0' y1='30' x2='840' y2='30' />
+  <line x1='0' y1='60' x2='840' y2='60' />
+  <line x1='0' y1='90' x2='840' y2='90' />
+  <line x1='0' y1='120' x2='840' y2='120' />
+  <line x1='0' y1='150' x2='840' y2='150' />
+  <line x1='0' y1='180' x2='840' y2='180' />
+  <line x1='0' y1='210' x2='840' y2='210' />
+  <line x1='0' y1='240' x2='840' y2='240' />
+  <line x1='0' y1='270' x2='840' y2='270' />
+  <line x1='0' y1='300' x2='840' y2='300' />
+  <line x1='0' y1='330' x2='840' y2='330' />
+  <line x1='0' y1='360' x2='840' y2='360' />
+  <line x1='0' y1='390' x2='840' y2='390' />
+  <line x1='0' y1='420' x2='840' y2='420' />
+  <line x1='0' y1='450' x2='840' y2='450' />
+  <line x1='0' y1='480' x2='840' y2='480' />
+  <line x1='0' y1='510' x2='840' y2='510' />
+  <line x1='0' y1='540' x2='840' y2='540' />
+  <line x1='0' y1='570' x2='840' y2='570' />
+  <line x1='0' y1='600' x2='840' y2='600' />
+  <line x1='0' y1='630' x2='840' y2='630' />
+  <line x1='0' y1='660' x2='840' y2='660' />
+  <line x1='0' y1='690' x2='840' y2='690' />
+  <line x1='0' y1='720' x2='840' y2='720' />
+  <line x1='0' y1='750' x2='840' y2='750' />
+  <line x1='0' y1='780' x2='840' y2='780' />
+  <line x1='0' y1='810' x2='840' y2='810' />
+  <line x1='0' y1='840' x2='840' y2='840' />
+  <line x1='0' y1='870' x2='840' y2='870' />
+  <line x1='0' y1='900' x2='840' y2='900' />
+  <line x1='0' y1='930' x2='840' y2='930' />
+  <line x1='0' y1='960' x2='840' y2='960' />
+  <line x1='0' y1='990' x2='840' y2='990' />
+  <line x1='0' y1='1020' x2='840' y2='1020' />
+  <line x1='0' y1='1050' x2='840' y2='1050' />
+  <line x1='0' y1='1080' x2='840' y2='1080' />
+  <line x1='0' y1='1110' x2='840' y2='1110' />
+  <line x1='0' y1='1140' x2='840' y2='1140' />
+  <line x1='0' y1='1170' x2='840' y2='1170' />
+  <line x1='0' y1='1200' x2='840' y2='1200' />
+  <line x1='0' y1='1230' x2='840' y2='1230' />
+  <line x1='0' y1='1260' x2='840' y2='1260' />
+  <line x1='0' y1='1290' x2='840' y2='1290' />
+  <line x1='0' y1='1320' x2='840' y2='1320' />
+  <line x1='0' y1='1350' x2='840' y2='1350' />
+  <line x1='0' y1='1380' x2='840' y2='1380' />
+  <line x1='0' y1='1410' x2='840' y2='1410' />
+  <line x1='0' y1='1440' x2='840' y2='1440' />
+  <line x1='0' y1='1470' x2='840' y2='1470' />
+  <line x1='0' y1='1500' x2='840' y2='1500' />
+  <line x1='0' y1='1530' x2='840' y2='1530' />
+  <line x1='0' y1='1560' x2='840' y2='1560' />
+  <line x1='0' y1='1590' x2='840' y2='1590' />
+  <line x1='0' y1='1620' x2='840' y2='1620' />
+  <line x1='0' y1='1650' x2='840' y2='1650' />
+  <line x1='0' y1='1680' x2='840' y2='1680' />
+</g>
+<g transform='' stroke='' style='' fill=''>
+  <g transform='' stroke='none' style='' fill='#fff'>
+    <rect x='-60' y='-60' width='960' height='60' />
+    <rect x='-60' y='1680' width='960' height='60' />
+    <rect x='-60' y='-60' width='60' height='1800' />
+    <rect x='840' y='-60' width='60' height='1800' />
+  </g>
+  <g transform='' stroke='' style='' fill='transparent'>
+    <rect x='0' y='0' width='840' height='1680' />
+  </g>
+</g>
+</svg>

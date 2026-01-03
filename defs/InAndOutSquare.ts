@@ -62,6 +62,7 @@ const InAndOut: DiamondDefinition = {
 
     // correction of bottom right backgrounds
     { x: BASIS * 2, y: BASIS * 2, radius: BASIS, parts: ['br'] },
+    { x: BASIS * 2, y: BASIS * 4, radius: BASIS, parts: ['tr'] },
   ],
 };
 
